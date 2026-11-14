@@ -1,0 +1,13 @@
+{
+  "vaults": {
+    "personal": "/path/to/obsidian/vault-personal",
+    "work": "/path/to/obsidian/vault-work"
+  },
+  "channels": {
+    "111111111111111111": "personal",
+    "222222222222222222": "work"
+  },
+  "tree_max_entries": 500,
+  "max_file_bytes": 200000,
+  "llm_max_tool_rounds": 8
+}
